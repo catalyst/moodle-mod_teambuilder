@@ -39,7 +39,7 @@ $a  = optional_param('a', 0, PARAM_INT);  // Teambuilder instance ID.
 $preview = optional_param('preview', 0, PARAM_INT);
 $action = optional_param('action', null, PARAM_TEXT);
 $groupingid = optional_param('groupingID', 0, PARAM_INT);
-$groupingname = trim(optional_param('groupingName', null, PARAM_TEXT));
+$groupingname = trim(optional_param('groupingName', '', PARAM_TEXT));
 $inheritgroupingname = optional_param('inheritGroupingName', 0, PARAM_INT);
 $nogrouping = optional_param('nogrouping', 0, PARAM_INT);
 if (!$nogrouping) {
